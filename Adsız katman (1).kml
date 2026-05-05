@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document id="document">
+	<name>Adsız katman</name>
+	<gx:CascadingStyle kml:id="__managed_style_04BA1B2C183F2D7B5A19">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1B6B0CC0BF3F2D7B5A18">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_006EE92DC93F2D7B5A18">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1B6B0CC0BF3F2D7B5A18</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_04BA1B2C183F2D7B5A19</styleUrl>
+		</Pair>
+	</StyleMap>
+	<NetworkLink id="5C0B2AB1E1000001">
+		<name>DEFNE DEFNEM OTEL</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_006EE92DC93F2D7B5A18</styleUrl>
+		<Link>
+			<href>https://www.google.com/maps/d/u/0/kml?forcekml=1&amp;mid=1XvLpw2KbbunsZDU812-_E1UmRmELza4&amp;lid=xEe670xooqc</href>
+		</Link>
+	</NetworkLink>
+	<Placemark id="08AF3C2D4F3F2D7BE760">
+		<name>Beach Gate</name>
+		<LookAt>
+			<longitude>31.38261348244192</longitude>
+			<latitude>36.78675864517957</latitude>
+			<altitude>20.29552350948493</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>905.6579271239752</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_006EE92DC93F2D7B5A18</styleUrl>
+		<Point>
+			<coordinates>31.3831596745822,36.78790414348229,14.83164233496214</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0B8C5A16623F2D7C53EC">
+		<name>Beach Bar</name>
+		<LookAt>
+			<longitude>31.38261348244192</longitude>
+			<latitude>36.78675864517957</latitude>
+			<altitude>20.29552350948493</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>905.6579271239752</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_006EE92DC93F2D7B5A18</styleUrl>
+		<Point>
+			<coordinates>31.38055444772531,36.78518927928621,9.993135737062008</coordinates>
+		</Point>
+	</Placemark>
+</Document>
+</kml>
